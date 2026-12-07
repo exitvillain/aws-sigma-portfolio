@@ -1,0 +1,18 @@
+{
+  "eventVersion": "1.08",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AROA1234567890EXAMPLE:lambdamanager",
+    "arn": "arn:aws:sts::123456789012:assumed-role/github-actions-deploy/deploy-job-42",
+    "accountId": "123456789012"
+  },
+  "eventTime": "2026-12-06T00:25:00Z",
+  "eventSource": "lambda.amazonaws.com",
+  "eventName": "UpdateFunctionCode20150331",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.42",
+  "requestParameters": {
+    "functionName": "admin_function"
+  },
+  "recipientAccountId": "123456789012"
+}

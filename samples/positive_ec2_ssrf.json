@@ -1,0 +1,79 @@
+{
+  "eventVersion": "1.11",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AROASQH7D4OY6YKK5RTK4:i-0e7a643f8e848e4a0",
+    "arn": "arn:aws:sts::123456789012:assumed-role/cg-ec2-role-cgidehu6lwzrqx/i-0e7a643f8e848e4a0",
+    "accountId": "123456789012",
+    "accessKeyId": "ASIASQH7D4OY5QHZB4I6",
+    "sessionContext": {
+      "sessionIssuer": {
+        "type": "Role",
+        "principalId": "AROASQH7D4OY6YKK5RTK4",
+        "arn": "arn:aws:iam::123456789012:role/cg-ec2-role-cgidehu6lwzrqx",
+        "accountId": "123456789012",
+        "userName": "cg-ec2-role-cgidehu6lwzrqx"
+      },
+      "attributes": {
+        "creationDate": "2026-12-06T00:12:25Z",
+        "mfaAuthenticated": "false"
+      },
+      "ec2RoleDelivery": "1.0"
+    },
+    "inScopeOf": {
+      "issuerType": "AWS::EC2::Instance",
+      "credentialsIssuedTo": "arn:aws:ec2:us-east-1:123456789012:instance/i-0e7a643f8e848e4a0"
+    }
+  },
+  "eventTime": "2026-12-06T00:46:35Z",
+  "eventSource": "s3.amazonaws.com",
+  "eventName": "ListObjects",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.42",
+  "userAgent": "[aws-cli/2.27.13 md/awscrt#0.26.1 ua/2.1 os/linux#6.17.4-76061704-generic md/arch#x86_64 lang/python#3.13.3 md/pyimpl#CPython m/C cfg/retry-mode#standard md/installer#exe md/distrib#pop.22 md/prompt#off md/command#s3.ls]",
+  "requestParameters": {
+    "list-type": "2",
+    "bucketName": "cg-secret-s3-bucket-cgidehu6lwzrqx",
+    "encoding-type": "url",
+    "prefix": "aws",
+    "delimiter": "/",
+    "Host": "cg-secret-s3-bucket-cgidehu6lwzrqx.s3.amazonaws.com"
+  },
+  "responseElements": null,
+  "additionalEventData": {
+    "SignatureVersion": "SigV4",
+    "CipherSuite": "TLS_AES_128_GCM_SHA256",
+    "bytesTransferredIn": 0,
+    "startTime": 1796517995417,
+    "AuthenticationMethod": "AuthHeader",
+    "endTime": 1796517995441,
+    "x-amz-id-2": "spHL6W+NuYmLkSWrBsaHGveN6FfScKV14DVyCyzeWFQUHPsBu4UV73XN+1DcYSuiAUpwwr5ozGnU0eDmP4U60lEzo0rMztZH",
+    "turnAroundTime": 24,
+    "httpStatusCode": 200,
+    "bytesTransferredOut": 378
+  },
+  "requestID": "D61V9XRMF1X67X7C",
+  "eventID": "32862296-3731-41dc-b429-67abfd9a51e8",
+  "readOnly": true,
+  "resources": [
+    {
+      "accountId": "123456789012",
+      "type": "AWS::S3::Bucket",
+      "ARN": "arn:aws:s3:::cg-secret-s3-bucket-cgidehu6lwzrqx"
+    },
+    {
+      "type": "AWS::S3::Object",
+      "ARNPrefix": "arn:aws:s3:::cg-secret-s3-bucket-cgidehu6lwzrqx/aws"
+    }
+  ],
+  "eventType": "AwsApiCall",
+  "managementEvent": false,
+  "recipientAccountId": "123456789012",
+  "eventCategory": "Data",
+  "tlsDetails": {
+    "tlsVersion": "TLSv1.3",
+    "cipherSuite": "TLS_AES_128_GCM_SHA256",
+    "clientProvidedHostHeader": "cg-secret-s3-bucket-cgidehu6lwzrqx.s3.amazonaws.com",
+    "keyExchange": "x25519"
+  }
+}

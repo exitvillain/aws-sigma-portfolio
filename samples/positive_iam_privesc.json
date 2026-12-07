@@ -1,0 +1,19 @@
+{
+  "eventVersion": "1.08",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AROA1234567890EXAMPLE:lambda-exec",
+    "arn": "arn:aws:sts::123456789012:assumed-role/cgidd01shh3w0i_admin_lambda/lambda-exec",
+    "accountId": "123456789012"
+  },
+  "eventTime": "2026-12-06T00:26:00Z",
+  "eventSource": "iam.amazonaws.com",
+  "eventName": "AttachUserPolicy",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.42",
+  "requestParameters": {
+    "userName": "chris-cgidd01shh3w0i",
+    "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+  },
+  "recipientAccountId": "123456789012"
+}

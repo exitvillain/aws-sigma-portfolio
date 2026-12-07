@@ -1,0 +1,21 @@
+{
+  "eventVersion": "1.08",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDA1234567890EXAMPLE",
+    "arn": "arn:aws:sts::123456789012:assumed-role/terraform-deploy/session-1",
+    "accountId": "123456789012",
+    "userName": "cgidksn2to1h8i_low_priv_user"
+  },
+  "eventTime": "2026-12-06T19:30:00Z",
+  "eventSource": "sns.amazonaws.com",
+  "eventName": "Subscribe",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.42",
+  "requestParameters": {
+    "topicArn": "arn:aws:sns:us-east-1:123456789012:cgidksn2to1h8i_secrets_topic",
+    "protocol": "https",
+    "endpoint": "https://example.com"
+  },
+  "recipientAccountId": "123456789012"
+}

@@ -1,0 +1,62 @@
+{
+  "eventVersion": "1.11",
+  "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDASQH7D4OYVKKWEMP67",
+    "arn": "arn:aws:iam::123456789012:user/cgidk467y5pv9t_low_priv_user",
+    "accountId": "123456789012",
+    "accessKeyId": "ASIASQH7D4OY2RWQVU3A",
+    "userName": "cgidk467y5pv9t_low_priv_user",
+    "sessionContext": {
+      "attributes": {
+        "creationDate": "2026-12-06T17:54:48Z",
+        "mfaAuthenticated": "false"
+      }
+    },
+    "invokedBy": "elasticbeanstalk.amazonaws.com"
+  },
+  "eventTime": "2026-12-06T17:54:48Z",
+  "eventSource": "s3.amazonaws.com",
+  "eventName": "ListObjects",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.42",
+  "userAgent": "elasticbeanstalk.amazonaws.com",
+  "requestParameters": {
+    "bucketName": "elasticbeanstalk-us-east-1-123456789012",
+    "Host": "elasticbeanstalk-us-east-1-123456789012.s3.amazonaws.com",
+    "max-keys": "100",
+    "encoding-type": "url",
+    "prefix": "resources/templates/"
+  },
+  "responseElements": null,
+  "additionalEventData": {
+    "SignatureVersion": "SigV4",
+    "CipherSuite": "TLS_AES_128_GCM_SHA256",
+    "bytesTransferredIn": 0,
+    "startTime": 1796579688461,
+    "AuthenticationMethod": "AuthHeader",
+    "endTime": 1796579688475,
+    "x-amz-id-2": "HIikkKwEsIlRKt4+7x6BIRYgy1uyRS36qnhgTVAd6RGL6FaFjYEA6inZEP6bsZQtu3A4A5xhnkw=",
+    "turnAroundTime": 14,
+    "httpStatusCode": 200,
+    "bytesTransferredOut": 316
+  },
+  "requestID": "S7TKS6PBESQMCRTM",
+  "eventID": "2a30c587-121c-4f79-9b1a-e725ae4e72d0",
+  "readOnly": true,
+  "resources": [
+    {
+      "accountId": "123456789012",
+      "type": "AWS::S3::Bucket",
+      "ARN": "arn:aws:s3:::elasticbeanstalk-us-east-1-123456789012"
+    },
+    {
+      "type": "AWS::S3::Object",
+      "ARNPrefix": "arn:aws:s3:::elasticbeanstalk-us-east-1-123456789012/resources/templates/"
+    }
+  ],
+  "eventType": "AwsApiCall",
+  "managementEvent": false,
+  "recipientAccountId": "123456789012",
+  "eventCategory": "Data"
+}

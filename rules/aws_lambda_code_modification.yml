@@ -1,0 +1,30 @@
+title: AWS Lambda Function Code or Configuration Modification
+id: 5b2e9a1c-3d4f-4a8e-9c1b-7e2f4a6c8e01
+status: experimental
+description: Detects non-CI/CD roles modifying Lambda function source code or execution configuration, a common privilege escalation vector when a function holds a privileged IAM execution role.
+author: Daniel Gray
+date: 2026-12-07
+references:
+    - https://attack.mitre.org/techniques/T1548/
+tags:
+    - attack.privilege_escalation
+    - attack.persistence
+    - attack.t1548
+logsource:
+    product: aws
+    service: cloudtrail
+detection:
+    selection:
+        eventSource: 'lambda.amazonaws.com'
+        eventName:
+            - 'UpdateFunctionCode20150331'
+            - 'UpdateFunctionConfiguration20150331'
+    filter_authorized_roles:
+        userIdentity.arn|contains:
+            - 'github-actions-deploy'
+            - 'terraform-deploy'
+            - 'AWSServiceRole'
+    condition: selection and not filter_authorized_roles
+falsepositives:
+    - Developers pushing emergency hotfixes directly via AWS CLI outside CI/CD pipelines
+level: high

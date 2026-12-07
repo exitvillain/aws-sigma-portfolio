@@ -1,0 +1,32 @@
+title: AWS SNS Unauthorized Secret Topic Subscription
+id: 8c3a9d1b-724e-4a8f-9b1c-3e6f8a1d2b4e
+status: experimental
+description: Detects non-authorized identities subscribing external HTTP/HTTPS or email endpoints to AWS SNS topics, which can be used to intercept sensitive messages or system secrets.
+author: Daniel Gray
+date: 2026-12-07
+references:
+    - https://attack.mitre.org/techniques/T1530/
+tags:
+    - attack.collection
+    - attack.t1530
+logsource:
+    product: aws
+    service: cloudtrail
+detection:
+    selection:
+        eventSource: 'sns.amazonaws.com'
+        eventName: 'Subscribe'
+        requestParameters.protocol:
+            - 'http'
+            - 'https'
+            - 'email'
+            - 'email-json'
+    filter_authorized_roles:
+        userIdentity.arn|contains:
+            - 'AWSServiceRole'
+            - 'github-actions-deploy'
+            - 'terraform-deploy'
+    condition: selection and not filter_authorized_roles
+falsepositives:
+    - Developers configuring application webhooks or alerting endpoints manually
+level: high
